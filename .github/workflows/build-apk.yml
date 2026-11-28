@@ -27,7 +27,7 @@ jobs:
         run: gradle assembleDebug --stacktrace
 
       - name: Unggah File APK
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: KasirPOS-APK
           path: app/build/outputs/apk/debug/app-debug.apk
